@@ -1,0 +1,24 @@
+{
+  "app": "ui-component-library",
+  "defaultPort": 4714,
+  "cwd": ".",
+  "build": [
+    "bash",
+    "-c",
+    "[ -d node_modules ] || npm install --no-audit --no-fund --package-lock=false; npm run build"
+  ],
+  "serve": [
+    "python3",
+    "-m",
+    "http.server",
+    "{port}",
+    "--bind",
+    "127.0.0.1",
+    "--directory",
+    "storybook-static"
+  ],
+  "basePath": "/",
+  "readyPath": "/index.json",
+  "readyIncludes": "entries",
+  "env": {}
+}
